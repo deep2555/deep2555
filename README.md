@@ -1,267 +1,367 @@
 
-<!-- ================= HEADER ================= -->
+<!-- ================================================== -->
+<!--                  PROFILE HEADER                    -->
+<!-- ================================================== -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:36BCF7&height=220&section=header&text=Deepanshu%20Prashar&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Java%20Backend%20Developer&descAlignY=55&descSize=20" width="100%"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D1117,50:161B22,100:1F6FEB&height=170&text=Deepanshu%20Prashar&fontSize=34&fontColor=E6EDF3&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer&descSize=17&descAlignY=65" alt="Profile Header"/>
 </p>
-
-<!-- ================= TYPING ANIMATION ================= -->
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+%26+Microservices;REST+API+Development;Building+Scalable+Backend+Systems;Cloud+%26+DevOps+Enthusiast;Always+Learning+New+Technologies" alt="Typing Animation"/>
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&height=45&lines=Java+%7C+Spring+Boot+%7C+Microservices;Building+Secure+and+Scalable+REST+APIs;Backend+Engineering+%26+System+Design;Code.+Build.+Learn.+Repeat." alt="Typing Animation"/>
 </p>
-
-<!-- ================= SOCIAL LINKS ================= -->
 
 <p align="center">
   <a href="https://www.linkedin.com/in/deepanshu-prashar-2b6a9116a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:deepanshuprashar83@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://github.com/deep2555">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white"/>
   </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=deep2555&label=Profile%20Views&color=0e75b6&style=flat-square"/>
-  <img src="https://img.shields.io/github/followers/deep2555?label=Followers&style=flat-square&color=blue"/>
-  <img src="https://img.shields.io/github/stars/deep2555?affiliations=OWNER&style=flat-square&color=yellow&label=Stars"/>
+  <img src="https://img.shields.io/badge/Location-Leipzig%2C%20Germany-30363D?style=flat-square"/>
+  <img src="https://komarev.com/ghpvc/?username=deep2555&label=Profile+Views&color=1F6FEB&style=flat-square"/>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 01 / About Me
 
-<img align="right" alt="Developer Coding" width="280" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
+<img align="right" width="240" alt="Developer Coding" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
 
-I am a **Java Backend Developer** with 2+ years of experience,
-passionate about developing secure, scalable, and maintainable
-backend applications.
+I am a **Java Backend Developer** with 2+ years of
+experience developing backend applications, RESTful APIs,
+and microservices.
 
-- 📍 Based in Leipzig, Germany
-- 💼 Open to Backend Developer opportunities
-- 🌱 Exploring Cloud-Native Architecture and Distributed Systems
-- ⚙️ Working with Java, Spring Boot and REST APIs
-- 🔐 Interested in Application Security and Authentication
-- 🧪 Focused on Clean Code and Automated Testing
-- 🚀 Continuously improving my software engineering skills
-- 💬 Ask me about Java, Spring Boot, SQL and Backend Development
+My focus is on building secure, scalable, and maintainable
+software using modern backend technologies and software
+engineering principles.
+
+- Based in Leipzig, Germany
+- Open to Backend Developer opportunities
+- Passionate about backend architecture and system design
+- Interested in cloud-native and distributed applications
+- Committed to clean code and automated testing
 
 <br clear="all"/>
 
----
-
-## 🧑‍💻 Developer Profile
+### Developer Identity
 
 ```java
-public class Developer {
+public record Developer(
+    String name,
+    String role,
+    String location,
+    String[] expertise
+) {
+    public static void main(String[] args) {
 
-    String name = "Deepanshu Prashar";
+        var developer = new Developer(
+            "Deepanshu Prashar",
+            "Java Backend Developer",
+            "Leipzig, Germany",
+            new String[]{
+                "Java",
+                "Spring Boot",
+                "Microservices",
+                "REST APIs",
+                "System Design"
+            }
+        );
 
-    String role = "Java Backend Developer";
-
-    String location = "Leipzig, Germany";
-
-    String[] languages = {
-        "Java", "SQL", "Python", "JavaScript"
-    };
-
-    String[] frameworks = {
-        "Spring Boot",
-        "Spring Security",
-        "Hibernate",
-        "Spring Data JPA"
-    };
-
-    String[] interests = {
-        "Microservices",
-        "Distributed Systems",
-        "Cloud Computing",
-        "System Design",
-        "Clean Architecture"
-    };
-
-    boolean openToWork = true;
-
-    public String getMission() {
-        return "Build reliable and scalable software.";
+        System.out.println(
+            "Code. Build. Learn. Repeat."
+        );
     }
 }
 ```
 
 ---
 
-## 🛠️ Technical Skills
+## 02 / Technology Stack
 
-### Programming Languages
+<table>
+  <tr>
+    <td><b>Programming</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" height="38"/>
+      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" height="38"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" height="38"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud & DevOps</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=aws,docker,linux,githubactions&theme=dark" height="38"/>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Development Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman&theme=dark" height="38"/>
+    </td>
+  </tr>
+</table>
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-</p>
+### Core Backend Expertise
 
-### Backend Development
-
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/REST_API-005571?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-</p>
-
-### Databases
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
-</p>
-
-### Cloud & DevOps
-
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
-
-### Testing & Development Tools
-
-<p>
-  <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge"/>
-</p>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-1F6FEB?style=flat-square)
+![Microservices](https://img.shields.io/badge/Microservices-8957E5?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-30363D?style=flat-square)
+![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square)
+![Swagger](https://img.shields.io/badge/OpenAPI-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 
 ---
 
-## 🚀 Featured Projects
+## 03 / Featured Engineering Projects
 
-| Project | Description | Technology |
-|---------|-------------|------------|
-| Food Delivery Backend | Backend APIs and role-based authentication | Spring Boot, JWT, MySQL |
-| Order Processing System | Concurrent order processing and inventory management | Java, Multithreading |
-| Smart Warehouse System | Warehouse and cargo management | Java, OOP |
-| [Client-Server Communication](https://github.com/deep2555/Client-Server-Communication) | Network-based client-server communication | Java, Socket Programming |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Food Delivery API
+
+![Status](https://img.shields.io/badge/Status-In_Development-D29922?style=flat-square)
+
+**Category:** Backend Development
+
+A backend application for managing food ordering,
+user authentication, and order operations.
+
+**Engineering Focus**
+
+- RESTful API development
+- Role-based authorization
+- JWT authentication
+- Database integration
+- Layered architecture
+
+**Technology Stack**
+
+`Java` `Spring Boot` `JWT` `MySQL`
+
+</td>
+<td width="50%" valign="top">
+
+### Order Processing System
+
+![Category](https://img.shields.io/badge/Project-Core_Java-1F6FEB?style=flat-square)
+
+**Category:** Concurrent Programming
+
+A Java-based system focused on order processing
+and inventory management.
+
+**Engineering Focus**
+
+- Multithreading
+- Concurrent operations
+- Inventory management
+- Object-oriented design
+- Exception handling
+
+**Technology Stack**
+
+`Java` `Concurrency` `Collections` `OOP`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Smart Warehouse System
+
+![Category](https://img.shields.io/badge/Project-Software_Engineering-8957E5?style=flat-square)
+
+**Category:** Logistics Management
+
+A software solution focused on warehouse
+operations and cargo management.
+
+**Engineering Focus**
+
+- Warehouse operations
+- Cargo management
+- Transaction tracking
+- Modular design
+- Business logic implementation
+
+**Technology Stack**
+
+`Java` `OOP` `Collections`
+
+</td>
+<td width="50%" valign="top">
+
+### Client-Server Communication
+
+![Category](https://img.shields.io/badge/Project-Network_Programming-238636?style=flat-square)
+
+**Category:** Network Programming
+
+A Java application demonstrating communication
+between clients and servers.
+
+**Engineering Focus**
+
+- Socket programming
+- Client-server architecture
+- Network communication
+- Input/output streams
+- Exception handling
+
+**Technology Stack**
+
+`Java` `TCP/IP` `Sockets`
+
+[View Repository](https://github.com/deep2555/Client-Server-Communication)
+
+</td>
+</tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/deep2555?tab=repositories">
-    <img src="https://img.shields.io/badge/View_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## 📐 Software Engineering Principles
+## 04 / Engineering Principles
 
-- Object-Oriented Programming
-- SOLID Principles
-- Clean Code and Clean Architecture
-- Design Patterns
-- RESTful API Design
-- Layered Architecture
-- Exception Handling and Validation
-- Database Transactions
-- Multithreading and Concurrency
-- Unit Testing and Integration Testing
-- Continuous Integration and Continuous Deployment
+| Architecture | Development | Quality & Delivery |
+|:---|:---|:---|
+| Clean Architecture | Object-Oriented Programming | Unit Testing |
+| Layered Architecture | SOLID Principles | Integration Testing |
+| Microservices | Design Patterns | CI/CD |
+| RESTful Design | Exception Handling | Code Reviews |
+| System Design | Database Transactions | Version Control |
 
 ---
 
-## 📊 GitHub Statistics
+## 05 / GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=deep2555&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show=reviews,prs_merged,prs_merged_percentage" alt="GitHub Statistics"/>
-  <img width="41%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deep2555&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages"/>
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deep2555&theme=github_dark" alt="GitHub Contribution Summary"/>
 </p>
-
----
-
-## 🔥 GitHub Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=deep2555&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Contribution Streak"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deep2555&theme=github_dark" alt="GitHub Statistics"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deep2555&theme=github_dark" alt="Repository Languages"/>
 </p>
 
----
-
-## 🔀 Pull Requests & Code Contributions
+### Contribution Streak
 
 <p align="center">
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Adeep2555">
-    <img src="https://img.shields.io/badge/Pull_Requests-238636?style=for-the-badge&logo=git&logoColor=white"/>
-  </a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3Adeep2555">
-    <img src="https://img.shields.io/badge/Merged_PRs-8957E5?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://github.com/pulls?q=is%3Apr+is%3Aopen+author%3Adeep2555">
-    <img src="https://img.shields.io/badge/Open_PRs-2EA043?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://github.com/issues?q=is%3Aissue+author%3Adeep2555">
-    <img src="https://img.shields.io/badge/Issues-DA3633?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <img width="75%" src="https://streak-stats.demolab.com?user=deep2555&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Contribution Streak"/>
+</p>
+
+### Detailed Statistics
+
+<p align="center">
+  <img width="80%" src="https://github-readme-stats.vercel.app/api?username=deep2555&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&show=reviews,prs_merged,prs_merged_percentage" alt="Detailed GitHub Statistics"/>
 </p>
 
 ---
 
-## 📋 Recent GitHub Activity
+## 06 / Pull Requests & Collaboration
+
+<p align="center">
+  <a href="https://github.com/search?q=author%3Adeep2555+is%3Apr&type=pullrequests">
+    <img src="https://img.shields.io/badge/All_Pull_Requests-238636?style=flat-square&logo=git&logoColor=white"/>
+  </a>
+  <a href="https://github.com/search?q=author%3Adeep2555+is%3Apr+is%3Amerged&type=pullrequests">
+    <img src="https://img.shields.io/badge/Merged_PRs-8957E5?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/search?q=author%3Adeep2555+is%3Apr+is%3Aopen&type=pullrequests">
+    <img src="https://img.shields.io/badge/Open_PRs-2EA043?style=flat-square"/>
+  </a>
+  <a href="https://github.com/search?q=author%3Adeep2555+is%3Aissue&type=issues">
+    <img src="https://img.shields.io/badge/Issues-D29922?style=flat-square"/>
+  </a>
+  <a href="https://github.com/deep2555?tab=overview">
+    <img src="https://img.shields.io/badge/Latest_Contributions-1F6FEB?style=flat-square"/>
+  </a>
+</p>
+
+### Recent Development Activity
 
 <!--START_SECTION:activity-->
 <!--END_SECTION:activity-->
 
 ---
 
-## 📈 Contribution Activity Graph
+## 07 / Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=deep2555&theme=tokyo-night&hide_border=true&area=true&custom_title=Deepanshu%27s%20Contribution%20Graph" width="100%" alt="Contribution Activity Graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=deep2555&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph"/>
+</p>
+
+<details>
+  <summary><b>View additional contribution analytics</b></summary>
+
+  <br/>
+
+  <p align="center">
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deep2555&theme=github_dark"/>
+    <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=deep2555&theme=github_dark&utcOffset=1"/>
+  </p>
+
+</details>
+
+---
+
+## 08 / GitHub Achievements
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/deep2555?style=flat-square&logo=github&label=Followers&color=1F6FEB"/>
+  <img src="https://img.shields.io/github/stars/deep2555?affiliations=OWNER&style=flat-square&logo=github&label=Stars&color=D29922"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/deep2555?tab=achievements">
+    View GitHub Achievements
+  </a>
 </p>
 
 ---
 
-## 📊 Detailed Contribution Summary
+## 09 / Currently Exploring
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=deep2555&theme=tokyonight" width="100%"/>
+  <img src="https://skillicons.dev/icons?i=kubernetes,kafka,redis&theme=dark" height="42"/>
 </p>
 
-<p align="center">
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=deep2555&theme=tokyonight"/>
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=deep2555&theme=tokyonight"/>
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=deep2555&theme=tokyonight"/>
-</p>
-
-<p align="center">
-  <img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=deep2555&theme=tokyonight&utcOffset=1"/>
-</p>
+| Technology | Learning Focus |
+|:---|:---|
+| Kubernetes | Container orchestration |
+| Apache Kafka | Event-driven architecture |
+| Redis | Caching and performance |
+| Distributed Systems | Scalability and reliability |
+| System Design | Production-ready architecture |
+| Cloud Engineering | Deployment and infrastructure |
 
 ---
 
-## 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=deep2555&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=2&column=4"/>
-</p>
-
----
-
-## 🐍 Contribution Snake Animation
+## 10 / Contribution Snake
 
 <p align="center">
   <picture>
@@ -269,61 +369,33 @@ public class Developer {
       srcset="https://raw.githubusercontent.com/deep2555/deep2555/output/github-contribution-grid-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)"
       srcset="https://raw.githubusercontent.com/deep2555/deep2555/output/github-contribution-grid-snake.svg"/>
-    <img alt="Contribution Snake"
+    <img width="100%" alt="Contribution Snake Animation"
       src="https://raw.githubusercontent.com/deep2555/deep2555/output/github-contribution-grid-snake.svg"/>
   </picture>
 </p>
 
 ---
 
-## 🌱 Currently Learning
+## 11 / Let's Connect
 
-<p>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/System_Design-1F6FEB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Distributed_Systems-8957E5?style=for-the-badge"/>
+<p align="center">
+  Open to backend engineering opportunities,
+  technical collaboration and open-source contributions.
 </p>
-
----
-
-## 🎯 Career Goals
-
-- Build production-ready backend applications
-- Develop scalable microservices
-- Strengthen system design and cloud architecture skills
-- Contribute to open-source software
-- Improve automated testing and CI/CD practices
-- Grow as a professional software engineer
-
----
-
-## 🤝 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/deepanshu-prashar-2b6a9116a/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:deepanshuprashar83@gmail.com">
-    <img src="https://img.shields.io/badge/Send_an_Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Contact_Me-EA4335?style=flat-square&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer Quote"/>
-</p>
-
----
-
-<p align="center">
-  <b>Building reliable backend systems, one commit at a time.</b>
+  <samp>Code. Build. Learn. Repeat.</samp>
 </p>
 
 <p align="center">
-  ⭐ Feel free to explore my repositories and connect with me!
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=100&section=footer"/>
 </p>
-
-<!-- ================= ANIMATED FOOTER ================= -->
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:36BCF7&height=120&section=footer" width="100%"/>
