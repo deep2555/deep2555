@@ -33,94 +33,67 @@ Java Backend Developer | Software Engineer | Data Science
 
 ## 👨‍💻 About Me
 
-<img align="right" width="240" alt="Developer Coding" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
+<img align="right" width="220" alt="Developer Coding" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"/>
 
-I am a **Java Backend Developer** with a professional background in enterprise software development and a Master's degree in Data Science and Analytics.
+I am a **Java Backend Developer and Software Engineer** with professional experience in enterprise application development and a Master's degree in Data Science and Analytics.
 
-I focus on transforming complex business requirements into structured, secure and maintainable software solutions.
+My passion lies in transforming complex business challenges into practical, reliable and maintainable software solutions.
 
-- Enterprise backend application development
-- REST API design and integration
-- Object-oriented programming and system design
-- Database architecture and management
-- Cloud-native and distributed applications
-- Software products and web development
+Combining software engineering with an analytical mindset, I focus on backend architecture, API development, database management and digital product development.
+
+### Areas of Interest
+
+- Backend Engineering & System Design
+- REST APIs & Microservices Architecture
+- Full-Stack Web & Application Development
+- Cloud Computing & DevOps
+- Data Science & Intelligent Software Solutions
+- Digital Products & Business Automation
 
 <br clear="all"/>
 
-### Developer Identity
+---
 
-```java
-public record Developer(
-    String name,
-    String role,
-    String[] expertise,
-    String mission
-) {
-    public static void main(String[] args) {
+## 💡 What I Do
 
-        var developer = new Developer(
-            "Deepanshu Prashar",
-            "Java Backend Developer",
-            new String[]{
-                "Java",
-                "Spring Boot",
-                "Microservices",
-                "REST APIs",
-                "System Design",
-                "Data Science"
-            },
-            "Build software that solves real problems."
-        );
+| Domain | Focus |
+|--------|-------|
+| **Backend Engineering** | Develop structured backend applications and REST APIs. |
+| **System Design** | Design maintainable software architectures and business workflows. |
+| **Web Development** | Create responsive websites and interactive web applications. |
+| **Database Engineering** | Model, manage and integrate relational databases. |
+| **Cloud & DevOps** | Explore application deployment, containerization and automation. |
+| **Digital Products** | Design software solutions that address practical business challenges. |
+| **Data Analytics** | Apply analytical and machine learning techniques to data-driven problems. |
 
-        System.out.println(developer.mission());
-    }
-}
+### My Development Workflow
+
+```mermaid
+flowchart LR
+    A[Understand Problem] --> B[Design Solution]
+    B --> C[Develop]
+    C --> D[Test]
+    D --> E[Deploy]
+    E --> F[Improve]
 ```
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Technical Expertise
 
-<table>
-  <tr>
-    <td><b>Programming</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=java,python,js&theme=dark" height="42"/>
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend Development</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" height="42"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Databases</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=mysql&theme=dark" height="42"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Cloud & DevOps</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,terraform&theme=dark" height="42"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" height="42"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Developer Tools</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,eclipse&theme=dark" height="42"/>
-    </td>
-  </tr>
-</table>
+| Category | Technologies & Skills |
+|----------|----------------------|
+| **Programming Languages** | Java, Python, JavaScript, SQL |
+| **Backend Frameworks** | Spring Boot, Spring MVC, Spring Security, Hibernate, JPA |
+| **Frontend Technologies** | HTML5, CSS3, JavaScript |
+| **Databases** | MySQL, Relational Database Design |
+| **Cloud Computing** | AWS EC2, S3, Lambda, EKS |
+| **DevOps & Deployment** | Docker, Kubernetes, Terraform, CI/CD |
+| **Software Architecture** | Microservices, REST APIs, MVC, Layered Architecture |
+| **Core Engineering** | OOP, Multithreading, Concurrency, Exception Handling |
+| **Data Science** | Python, Machine Learning, Data Analysis, Jupyter Notebook |
+| **Development Tools** | Git, GitHub, Postman, Eclipse, VS Code, Jira, SonarQube |
+| **Methodologies** | Agile, Scrum, Test-Driven Development |
 
 ---
 
@@ -132,9 +105,13 @@ public record Developer(
 ![Concurrency](https://img.shields.io/badge/Concurrency-Multithreading-blue?style=flat-square)
 ![OOP](https://img.shields.io/badge/Architecture-OOP-green?style=flat-square)
 
-**Problem**
+**Project Overview**
 
-Concurrent customer orders can create race conditions, inconsistent inventory records and overselling.
+A backend order processing system designed around concurrent order execution, safe inventory management and reliable transaction logging.
+
+**Problem Statement**
+
+When multiple customers place orders simultaneously, shared inventory can become inconsistent, resulting in race conditions, incorrect stock levels and failed transactions.
 
 **Engineering Approach**
 
@@ -143,17 +120,24 @@ Concurrent customer orders can create race conditions, inconsistent inventory re
 - Synchronization and ReentrantLock.
 - Structured logging and exception handling.
 - File-based order intake.
+- Inventory validation before order completion.
 
-**Architecture**
+**System Architecture**
 
 ```mermaid
 flowchart LR
     A[Order Input] --> B[Order Queue]
     B --> C[Processing Engine]
-    C --> D[Inventory Validation]
-    D --> E[Transaction Logging]
-    D --> F[Order Result]
+    C --> D{Inventory Available?}
+    D -->|Yes| E[Update Inventory]
+    D -->|No| F[Reject Order]
+    E --> G[Transaction Logging]
+    F --> G
 ```
+
+**Engineering Concepts**
+
+Concurrency Control, Thread Safety, OOP, Resource Management and Exception Handling.
 
 <a href="https://deep2555.github.io/?demo=order">
   <img src="https://img.shields.io/badge/▶_Live_Demo-249B73?style=for-the-badge"/>
@@ -167,27 +151,37 @@ flowchart LR
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![REST](https://img.shields.io/badge/REST-API-blue?style=flat-square)
 
-**Problem**
+**Project Overview**
 
-Food delivery platforms require structured backend services to manage users, authorization, orders and database transactions.
+A backend application designed around food ordering workflows, secure access control and structured database operations.
+
+**Problem Statement**
+
+Food delivery platforms require reliable backend services to manage customers, authentication, menu items and order transactions.
 
 **Engineering Approach**
 
-- RESTful API architecture.
+- RESTful API architecture using Spring Boot.
 - User authentication and role-based authorization.
 - Controller-Service-Repository separation.
 - JPA and MySQL database integration.
-- Order management workflows.
+- Customer and order management workflows.
+- Centralized application logging.
 
-**Architecture**
+**System Architecture**
 
 ```mermaid
 flowchart LR
     A[Client] --> B[REST Controller]
-    B --> C[Service Layer]
-    C --> D[Repository]
-    D --> E[(MySQL)]
+    B --> C[Security Layer]
+    C --> D[Service Layer]
+    D --> E[Repository]
+    E --> F[(MySQL Database)]
 ```
+
+**Engineering Concepts**
+
+REST API Development, Authentication, Authorization, Layered Architecture and Database Integration.
 
 <a href="https://deep2555.github.io/?demo=food">
   <img src="https://img.shields.io/badge/▶_API_Demo-249B73?style=for-the-badge"/>
@@ -201,23 +195,42 @@ flowchart LR
 ![Logistics](https://img.shields.io/badge/Domain-Logistics-blue?style=flat-square)
 ![OOP](https://img.shields.io/badge/Design-OOP-green?style=flat-square)
 
-**Problem**
+**Project Overview**
 
-Warehouses need to track cargo locations, validate storage availability and maintain accurate transaction records.
+A warehouse management system concept focused on cargo tracking, storage allocation and transaction management.
+
+**Problem Statement**
+
+Warehouse operations require accurate cargo locations, efficient use of storage space and reliable movement history.
 
 **Engineering Approach**
 
-- Two-dimensional warehouse grid.
+- Two-dimensional warehouse storage grid.
 - Cargo placement and removal.
 - Object-oriented cargo modeling.
 - Storage location validation.
 - Transaction history management.
 
+**System Architecture**
+
+```mermaid
+flowchart LR
+    A[Cargo Arrival] --> B[Warehouse Management]
+    B --> C[Storage Validation]
+    C --> D[Cargo Allocation]
+    D --> E[Inventory Record]
+    E --> F[Transaction History]
+```
+
+**Engineering Concepts**
+
+Object-Oriented Programming, Data Structures, Business Logic, Validation and File Handling.
+
 <a href="https://deep2555.github.io/?demo=warehouse">
   <img src="https://img.shields.io/badge/▶_Live_Demo-249B73?style=for-the-badge"/>
 </a>
 
-> Interactive demos use browser-based simulations to illustrate each project's engineering logic.
+> Interactive portfolio demos use browser-based simulations to illustrate each project's engineering logic rather than deployed Java backend services.
 
 ---
 
@@ -225,58 +238,100 @@ Warehouses need to track cargo locations, validate storage availability and main
 
 | Project | Domain | Technology |
 |---------|--------|------------|
-| [Car Price Prediction](https://github.com/deep2555/Car-Price-Prediction) | Machine Learning | Python, Jupyter |
-| [Client-Server Communication](https://github.com/deep2555/Client-Server-Communication) | Networking | Java |
+| [Car Price Prediction](https://github.com/deep2555/Car-Price-Prediction) | Machine Learning | Python, Jupyter Notebook |
+| [Client-Server Communication](https://github.com/deep2555/Client-Server-Communication) | Network Programming | Java |
 | [Stock Trading](https://github.com/deep2555/Stock-Trading) | Financial Software | Java |
-| [iEducate Website](https://github.com/deep2555/iEducate-web) | Web Development | HTML, CSS, JS |
+| [iEducate Website](https://github.com/deep2555/iEducate-web) | Web Development | HTML, CSS, JavaScript |
+
+<p align="center">
+  <a href="https://github.com/deep2555?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+---
+
+## 📈 GitHub Analytics
+
+### Contribution Activity
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=deep2555&theme=github-dark&hide_border=true&area=true&color=58A6FF&line=36BC9B&point=FFFFFF" alt="GitHub Contribution Activity"/>
+</p>
+
+### Development Statistics
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=deep2555&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub Statistics"/>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deep2555&layout=compact&theme=github_dark&hide_border=true" alt="Repository Languages"/>
+</p>
+
+### Contribution Streak
+
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=deep2555&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
+
+*Language statistics reflect repository code distribution, not proficiency levels.*
 
 ---
 
 ## 💼 Professional Experience
 
 ### Java Backend Developer
+
 **Newgen Software Pvt. Ltd. | Noida, India**
 
 June 2021 – November 2022
 
-- Enterprise-grade backend application development.
-- REST API and database-driven module development.
-- Java, Spring Boot, Hibernate and SQL integration.
-- Transactional consistency and database operations.
-- Agile development and cross-functional collaboration.
-- Code reviews, debugging and issue resolution.
+**Key Responsibilities**
+
+- Developed and maintained enterprise backend applications.
+- Designed REST APIs and database-driven components.
+- Worked with Java, Spring Boot, Hibernate and SQL.
+- Supported database integrity and transactional workflows.
+- Collaborated with quality assurance and cross-functional teams.
+- Participated in Agile development and release cycles.
+- Contributed to code reviews, debugging and issue resolution.
+
+**Technology Stack**
+
+Java, Spring Boot, Hibernate, JPA, SQL, REST APIs, Git, Agile/Scrum
 
 ---
 
 ## 🎓 Education
 
-### MSc — Data Science and Analytics
+### Master of Science — Data Science and Analytics
 
-**Berlin School of Business and Innovation, Germany**
+**Berlin School of Business and Innovation**
+
+Berlin, Germany
 
 October 2022 – May 2024
 
-Academic focus on data analysis, machine learning and data-driven software solutions.
+**Academic Focus**
+
+- Data Analysis
+- Machine Learning
+- Data-Driven Decision Making
+- Statistical Analysis
+- Analytical Software Solutions
 
 ---
 
 ## ⚙️ Engineering Philosophy
 
-```mermaid
-flowchart LR
-    A[Understand] --> B[Design]
-    B --> C[Develop]
-    C --> D[Test]
-    D --> E[Improve]
-```
+I believe software development is not just about writing code, but about understanding problems and designing solutions that create meaningful value.
 
-My goal is to create software that is:
+My approach emphasizes:
 
-- Reliable
-- Secure
-- Maintainable
-- Scalable
-- Focused on real business problems
+- Clean and maintainable code.
+- Reliable backend architecture.
+- Clear separation of responsibilities.
+- Secure application design.
+- Automated testing and continuous improvement.
+- Practical solutions to real business problems.
 
 ---
 
@@ -288,7 +343,15 @@ My goal is to create software that is:
   </a>
 </p>
 
-Explore my professional experience, technical expertise, project architecture and interactive software demonstrations.
+My professional portfolio brings together:
+
+- Software engineering projects.
+- Interactive project demonstrations.
+- System architecture and engineering approaches.
+- Professional experience and education.
+- Technical expertise and contact information.
+
+**Portfolio:** https://deep2555.github.io/
 
 ---
 
@@ -296,13 +359,13 @@ Explore my professional experience, technical expertise, project architecture an
 
 <p align="center">
   <a href="https://www.linkedin.com/in/deepanshu-prashar-2b6a9116a/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-  </a>
-  <a href="https://github.com/deep2555">
-    <img src="https://skillicons.dev/icons?i=github" height="45"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:dprashar.work@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://deep2555.github.io/">
+    <img src="https://img.shields.io/badge/Website-Portfolio-36BC9B?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 </p>
 
@@ -312,7 +375,7 @@ Explore my professional experience, technical expertise, project architecture an
 </p>
 
 <p align="center">
-  <i>Code. Build. Solve. Repeat.</i>
+  <i>Turning ideas into software. Solving problems through engineering.</i>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:36BC9B&height=100&section=footer" width="100%"/>
